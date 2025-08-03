@@ -1,0 +1,21 @@
+services:
+  ros2_dev:
+    # カレントディレクトリのDockerfileをビルドして使用します
+    build:
+      context: .
+      dockerfile: Dockerfile
+    # コンテナに名前を付けます
+    container_name: ros2_dev_container
+    # ポートフォワーディングの設定
+    # ホストの6080番ポートをコンテナの80番ポートに接続します
+    ports:
+      - "6080:80"
+    # ホストとコンテナのフォルダを接続（マウント）します
+    volumes:
+      # ホストの./ros2_wsフォルダを、コンテナの/root/ros2_wsにマウントします
+      # これにより、コンテナ内の作業がホストに保存されます
+      - ./ros2_ws:/home/ubuntu/ros2_ws
+      - ./Makefile:/home/ubuntu/ros2_ws/Makefile
+    # コンテナを起動し続けるための設定
+    tty: true
+    stdin_open: true

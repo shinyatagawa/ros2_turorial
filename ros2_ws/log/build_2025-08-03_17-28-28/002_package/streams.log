@@ -1,0 +1,37 @@
+[0.981s] Invoking command in '/home/ubuntu/ros2_ws/002_package': PYTHONPATH=/home/ubuntu/ros2_ws/build/002_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/002_package/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/002_package build --build-base /home/ubuntu/ros2_ws/build/002_package/build install --record /home/ubuntu/ros2_ws/build/002_package/install.log --single-version-externally-managed install_data
+[1.510s] running egg_info
+[1.512s] creating ../build/002_package/002_package.egg-info
+[1.512s] writing ../build/002_package/002_package.egg-info/PKG-INFO
+[1.514s] writing dependency_links to ../build/002_package/002_package.egg-info/dependency_links.txt
+[1.515s] writing entry points to ../build/002_package/002_package.egg-info/entry_points.txt
+[1.515s] writing requirements to ../build/002_package/002_package.egg-info/requires.txt
+[1.516s] writing top-level names to ../build/002_package/002_package.egg-info/top_level.txt
+[1.518s] writing manifest file '../build/002_package/002_package.egg-info/SOURCES.txt'
+[1.522s] reading manifest file '../build/002_package/002_package.egg-info/SOURCES.txt'
+[1.524s] writing manifest file '../build/002_package/002_package.egg-info/SOURCES.txt'
+[1.524s] running build
+[1.524s] running build_py
+[1.525s] creating /home/ubuntu/ros2_ws/build/002_package/build
+[1.525s] creating /home/ubuntu/ros2_ws/build/002_package/build/lib
+[1.526s] creating /home/ubuntu/ros2_ws/build/002_package/build/lib/002_package
+[1.527s] copying 002_package/__init__.py -> /home/ubuntu/ros2_ws/build/002_package/build/lib/002_package
+[1.527s] copying 002_package/my_node.py -> /home/ubuntu/ros2_ws/build/002_package/build/lib/002_package
+[1.528s] running install
+[1.529s] running install_lib
+[1.531s] creating /home/ubuntu/ros2_ws/install/002_package/lib/python3.10/site-packages/002_package
+[1.531s] copying /home/ubuntu/ros2_ws/build/002_package/build/lib/002_package/__init__.py -> /home/ubuntu/ros2_ws/install/002_package/lib/python3.10/site-packages/002_package
+[1.532s] copying /home/ubuntu/ros2_ws/build/002_package/build/lib/002_package/my_node.py -> /home/ubuntu/ros2_ws/install/002_package/lib/python3.10/site-packages/002_package
+[1.533s] byte-compiling /home/ubuntu/ros2_ws/install/002_package/lib/python3.10/site-packages/002_package/__init__.py to __init__.cpython-310.pyc
+[1.534s] byte-compiling /home/ubuntu/ros2_ws/install/002_package/lib/python3.10/site-packages/002_package/my_node.py to my_node.cpython-310.pyc
+[1.536s] running install_data
+[1.537s] creating /home/ubuntu/ros2_ws/install/002_package/share/ament_index
+[1.537s] creating /home/ubuntu/ros2_ws/install/002_package/share/ament_index/resource_index
+[1.538s] creating /home/ubuntu/ros2_ws/install/002_package/share/ament_index/resource_index/packages
+[1.539s] copying resource/002_package -> /home/ubuntu/ros2_ws/install/002_package/share/ament_index/resource_index/packages
+[1.540s] copying package.xml -> /home/ubuntu/ros2_ws/install/002_package/share/002_package
+[1.540s] running install_egg_info
+[1.544s] Copying ../build/002_package/002_package.egg-info to /home/ubuntu/ros2_ws/install/002_package/lib/python3.10/site-packages/002_package-0.0.0-py3.10.egg-info
+[1.552s] running install_scripts
+[1.608s] Installing my_node script to /home/ubuntu/ros2_ws/install/002_package/lib/002_package
+[1.609s] writing list of installed files to '/home/ubuntu/ros2_ws/build/002_package/install.log'
+[1.670s] Invoked command in '/home/ubuntu/ros2_ws/002_package' returned '0': PYTHONPATH=/home/ubuntu/ros2_ws/build/002_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/002_package/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/002_package build --build-base /home/ubuntu/ros2_ws/build/002_package/build install --record /home/ubuntu/ros2_ws/build/002_package/install.log --single-version-externally-managed install_data

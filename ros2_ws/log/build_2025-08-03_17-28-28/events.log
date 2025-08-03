@@ -1,0 +1,59 @@
+[0.000000] (-) TimerEvent: {}
+[0.001171] (002_package) JobQueued: {'identifier': '002_package', 'dependencies': OrderedDict()}
+[0.001537] (002_package) JobStarted: {'identifier': '002_package'}
+[0.099510] (-) TimerEvent: {}
+[0.200055] (-) TimerEvent: {}
+[0.300591] (-) TimerEvent: {}
+[0.401521] (-) TimerEvent: {}
+[0.502159] (-) TimerEvent: {}
+[0.602760] (-) TimerEvent: {}
+[0.703330] (-) TimerEvent: {}
+[0.803847] (-) TimerEvent: {}
+[0.913984] (-) TimerEvent: {}
+[0.972140] (002_package) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/002_package', 'build', '--build-base', '/home/ubuntu/ros2_ws/build/002_package/build', 'install', '--record', '/home/ubuntu/ros2_ws/build/002_package/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/ubuntu/ros2_ws/002_package', 'env': {'VNCDESKTOP': '8144f39c0d29:1 (ubuntu)', 'QT_SCALE_FACTOR': '1', 'USER': 'ubuntu', 'SUPERVISOR_GROUP_NAME': 'vnc', 'HOSTNAME': '8144f39c0d29', 'XDG_SESSION_TYPE': 'x11', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'SHLVL': '2', 'OLDPWD': '/home/ubuntu/ros2_ws', 'HOME': '/home/ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/home/ubuntu/Desktop/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'LC_CTYPE': 'C.UTF-8', 'MAKEFLAGS': ' -- package=002_package', 'DBUS_SESSION_BUS_ADDRESS': 'unix:abstract=/tmp/dbus-Rj1Tkay3Re,guid=688d62089cd1be23c07523ba688f9146', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'package': '002_package', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '723', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/home/ubuntu/.cache/keyring-SXRHA3', 'MAKE_TERMERR': '/dev/pts/1', 'ROS_DISTRO': 'humble', '_': '/usr/bin/make', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'GTK_OVERLAY_SCROLLING': '0', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'INSIDE_CAJA_PYTHON': '', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'SESSION_MANAGER': 'local/8144f39c0d29:@/tmp/.ICE-unix/77,unix/8144f39c0d29:/tmp/.ICE-unix/77', 'MAKELEVEL': '1', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LD_PRELOAD': '/lib/aarch64-linux-gnu/libgcc_s.so.1', 'XDG_CURRENT_DESKTOP': 'MATE', 'SUPERVISOR_ENABLED': '1', 'MAKEOVERRIDES': '${-*-command-variables-*-}', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SSH_AUTH_SOCK': '/home/ubuntu/.cache/keyring-SXRHA3/ssh', 'TERMINATOR_UUID': 'urn:uuid:de083346-d9ba-4a24-b8e2-b8d2d98c9b18', 'MAKE_TERMOUT': '/dev/pts/1', 'PASSWD': 'ubuntu', 'SUPERVISOR_SERVER_URL': 'unix:///var/run/supervisor.sock', 'SUPERVISOR_PROCESS_NAME': 'vnc', 'PWD': '/home/ubuntu/ros2_ws/build/002_package', 'PYTHONPATH': '/home/ubuntu/ros2_ws/build/002_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/002_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'MFLAGS': '', 'MATE_DESKTOP_SESSION_ID': 'this-is-deprecated', 'COLCON': '1', 'VTE_VERSION': '6800', 'QT_FONT_DPI': '96'}, 'shell': False}
+[1.014262] (-) TimerEvent: {}
+[1.114950] (-) TimerEvent: {}
+[1.215839] (-) TimerEvent: {}
+[1.316685] (-) TimerEvent: {}
+[1.417625] (-) TimerEvent: {}
+[1.511606] (002_package) StdoutLine: {'line': b'running egg_info\n'}
+[1.512949] (002_package) StdoutLine: {'line': b'creating ../build/002_package/002_package.egg-info\n'}
+[1.513823] (002_package) StdoutLine: {'line': b'writing ../build/002_package/002_package.egg-info/PKG-INFO\n'}
+[1.515814] (002_package) StdoutLine: {'line': b'writing dependency_links to ../build/002_package/002_package.egg-info/dependency_links.txt\n'}
+[1.516628] (002_package) StdoutLine: {'line': b'writing entry points to ../build/002_package/002_package.egg-info/entry_points.txt\n'}
+[1.516819] (002_package) StdoutLine: {'line': b'writing requirements to ../build/002_package/002_package.egg-info/requires.txt\n'}
+[1.517342] (002_package) StdoutLine: {'line': b'writing top-level names to ../build/002_package/002_package.egg-info/top_level.txt\n'}
+[1.517883] (-) TimerEvent: {}
+[1.519009] (002_package) StdoutLine: {'line': b"writing manifest file '../build/002_package/002_package.egg-info/SOURCES.txt'\n"}
+[1.523153] (002_package) StdoutLine: {'line': b"reading manifest file '../build/002_package/002_package.egg-info/SOURCES.txt'\n"}
+[1.524619] (002_package) StdoutLine: {'line': b"writing manifest file '../build/002_package/002_package.egg-info/SOURCES.txt'\n"}
+[1.525765] (002_package) StdoutLine: {'line': b'running build\n'}
+[1.525949] (002_package) StdoutLine: {'line': b'running build_py\n'}
+[1.526086] (002_package) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/build/002_package/build\n'}
+[1.526603] (002_package) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/build/002_package/build/lib\n'}
+[1.527225] (002_package) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/build/002_package/build/lib/002_package\n'}
+[1.528384] (002_package) StdoutLine: {'line': b'copying 002_package/__init__.py -> /home/ubuntu/ros2_ws/build/002_package/build/lib/002_package\n'}
+[1.528913] (002_package) StdoutLine: {'line': b'copying 002_package/my_node.py -> /home/ubuntu/ros2_ws/build/002_package/build/lib/002_package\n'}
+[1.529524] (002_package) StdoutLine: {'line': b'running install\n'}
+[1.530289] (002_package) StdoutLine: {'line': b'running install_lib\n'}
+[1.532102] (002_package) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/install/002_package/lib/python3.10/site-packages/002_package\n'}
+[1.532640] (002_package) StdoutLine: {'line': b'copying /home/ubuntu/ros2_ws/build/002_package/build/lib/002_package/__init__.py -> /home/ubuntu/ros2_ws/install/002_package/lib/python3.10/site-packages/002_package\n'}
+[1.533065] (002_package) StdoutLine: {'line': b'copying /home/ubuntu/ros2_ws/build/002_package/build/lib/002_package/my_node.py -> /home/ubuntu/ros2_ws/install/002_package/lib/python3.10/site-packages/002_package\n'}
+[1.534481] (002_package) StdoutLine: {'line': b'byte-compiling /home/ubuntu/ros2_ws/install/002_package/lib/python3.10/site-packages/002_package/__init__.py to __init__.cpython-310.pyc\n'}
+[1.535841] (002_package) StdoutLine: {'line': b'byte-compiling /home/ubuntu/ros2_ws/install/002_package/lib/python3.10/site-packages/002_package/my_node.py to my_node.cpython-310.pyc\n'}
+[1.537550] (002_package) StdoutLine: {'line': b'running install_data\n'}
+[1.538089] (002_package) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/install/002_package/share/ament_index\n'}
+[1.538911] (002_package) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/install/002_package/share/ament_index/resource_index\n'}
+[1.539699] (002_package) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/install/002_package/share/ament_index/resource_index/packages\n'}
+[1.540536] (002_package) StdoutLine: {'line': b'copying resource/002_package -> /home/ubuntu/ros2_ws/install/002_package/share/ament_index/resource_index/packages\n'}
+[1.541160] (002_package) StdoutLine: {'line': b'copying package.xml -> /home/ubuntu/ros2_ws/install/002_package/share/002_package\n'}
+[1.541654] (002_package) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.545785] (002_package) StdoutLine: {'line': b'Copying ../build/002_package/002_package.egg-info to /home/ubuntu/ros2_ws/install/002_package/lib/python3.10/site-packages/002_package-0.0.0-py3.10.egg-info\n'}
+[1.553296] (002_package) StdoutLine: {'line': b'running install_scripts\n'}
+[1.609021] (002_package) StdoutLine: {'line': b'Installing my_node script to /home/ubuntu/ros2_ws/install/002_package/lib/002_package\n'}
+[1.610759] (002_package) StdoutLine: {'line': b"writing list of installed files to '/home/ubuntu/ros2_ws/build/002_package/install.log'\n"}
+[1.618164] (-) TimerEvent: {}
+[1.670860] (002_package) CommandEnded: {'returncode': 0}
+[1.717245] (002_package) JobEnded: {'identifier': '002_package', 'rc': 0}
+[1.720752] (-) TimerEvent: {}
+[1.720935] (-) EventReactorShutdown: {}
